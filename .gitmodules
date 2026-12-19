@@ -1,0 +1,32 @@
+[submodule "weave"]
+	path = weave
+	url = https://github.com/prulloac/weave.git
+	branch = main
+[submodule "weave-ai"]
+	path = weave-ai
+	url = https://github.com/prulloac/weave-ai.git
+	branch = main
+[submodule "weave-code"]
+	path = weave-code
+	url = https://github.com/prulloac/weave-code.git
+	branch = main
+[submodule "weave-codec-lz4"]
+	path = weave-codec-lz4
+	url = https://github.com/prulloac/weave-codec-lz4.git
+	branch = main
+[submodule "weave-docs"]
+	path = weave-docs
+	url = https://github.com/prulloac/weave-docs.git
+	branch = main
+[submodule "weave-git"]
+	path = weave-git
+	url = https://github.com/prulloac/weave-git.git
+	branch = main
+[submodule "weave-image"]
+	path = weave-image
+	url = https://github.com/prulloac/weave-image.git
+	branch = main
+[submodule "weave-skills"]
+	path = weave-skills
+	url = https://github.com/prulloac/weave-skills.git
+	branch = main
