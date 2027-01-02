@@ -1,6 +1,6 @@
 # AGENTS.md
 
-This repository is an umbrella superproject for the Weave projects. It contains no product code:
+This repository is an umbrella superproject for the Kumonosu projects. It contains no product code:
 every project lives in its own git submodule with independent history, CI, tags, and releases.
 
 ## Submodule behavior
@@ -13,7 +13,7 @@ every project lives in its own git submodule with independent history, CI, tags,
   1. Commit and push the change in the submodule repository.
   2. Run `git add <submodule>` in this repository.
   3. Commit the updated pointer here.
-- Cross-repository changes are **not atomic**. A feature spanning `weave`, `weave-docs`, or an
+- Cross-repository changes are **not atomic**. A feature spanning `kumonosu`, `kumonosu-docs`, or an
   extension still needs separate commits and usually separate pull requests, plus a pointer update
   in this repository.
 - Do not commit uncommitted work inside a submodule from here. Each submodule's own `AGENTS.md`
@@ -24,7 +24,7 @@ every project lives in its own git submodule with independent history, CI, tags,
 
 ```sh
 # Clone everything
-git clone --recurse-submodules https://github.com/prulloac/weave-superproject.git
+git clone --recurse-submodules https://github.com/prulloac/kumonosu-superproject.git
 
 # Initialize or restore pinned submodule commits
 git submodule update --init --recursive
@@ -49,14 +49,14 @@ from this repository.
 
 | Path | Role |
 | --- | --- |
-| `weave/` | Core CLI, engine, storage, MCP |
-| `weave-ai/` | AI enrichment, embeddings, reranking, vision |
-| `weave-code/` | Code and project analysis extension |
-| `weave-codec-lz4/` | LZ4 codec extension |
-| `weave-docs/` | Specs, ADRs, roadmap, backlog |
-| `weave-git/` | Git source-provider extension |
-| `weave-image/` | Image enrichment extension |
-| `weave-skills/` | Agent skills and installers |
+| `kumonosu/` | Core CLI, engine, storage, MCP |
+| `kumonosu-ai/` | AI enrichment, embeddings, reranking, vision |
+| `kumonosu-code/` | Code and project analysis extension |
+| `kumonosu-codec-lz4/` | LZ4 codec extension |
+| `kumonosu-docs/` | Specs, ADRs, roadmap, backlog |
+| `kumonosu-git/` | Git source-provider extension |
+| `kumonosu-image/` | Image enrichment extension |
+| `kumonosu-skills/` | Agent skills and installers |
 
-Extensions remain standalone binaries that depend on the published Weave contracts, never on this
+Extensions remain standalone binaries that depend on the published Kumonosu contracts, never on this
 repository layout or on core Go internals.

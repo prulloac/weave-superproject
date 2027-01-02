@@ -1,32 +1,32 @@
-[submodule "weave"]
-	path = weave
-	url = https://github.com/prulloac/weave.git
+[submodule "kumonosu"]
+	path = kumonosu
+	url = https://github.com/prulloac/kumonosu.git
 	branch = main
-[submodule "weave-ai"]
-	path = weave-ai
-	url = https://github.com/prulloac/weave-ai.git
+[submodule "kumonosu-ai"]
+	path = kumonosu-ai
+	url = https://github.com/prulloac/kumonosu-ai.git
 	branch = main
-[submodule "weave-code"]
-	path = weave-code
-	url = https://github.com/prulloac/weave-code.git
+[submodule "kumonosu-code"]
+	path = kumonosu-code
+	url = https://github.com/prulloac/kumonosu-code.git
 	branch = main
-[submodule "weave-codec-lz4"]
-	path = weave-codec-lz4
-	url = https://github.com/prulloac/weave-codec-lz4.git
+[submodule "kumonosu-codec-lz4"]
+	path = kumonosu-codec-lz4
+	url = https://github.com/prulloac/kumonosu-codec-lz4.git
 	branch = main
-[submodule "weave-docs"]
-	path = weave-docs
-	url = https://github.com/prulloac/weave-docs.git
+[submodule "kumonosu-docs"]
+	path = kumonosu-docs
+	url = https://github.com/prulloac/kumonosu-docs.git
 	branch = main
-[submodule "weave-git"]
-	path = weave-git
-	url = https://github.com/prulloac/weave-git.git
+[submodule "kumonosu-git"]
+	path = kumonosu-git
+	url = https://github.com/prulloac/kumonosu-git.git
 	branch = main
-[submodule "weave-image"]
-	path = weave-image
-	url = https://github.com/prulloac/weave-image.git
+[submodule "kumonosu-image"]
+	path = kumonosu-image
+	url = https://github.com/prulloac/kumonosu-image.git
 	branch = main
-[submodule "weave-skills"]
-	path = weave-skills
-	url = https://github.com/prulloac/weave-skills.git
+[submodule "kumonosu-skills"]
+	path = kumonosu-skills
+	url = https://github.com/prulloac/kumonosu-skills.git
 	branch = main
