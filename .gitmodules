@@ -2,31 +2,15 @@
 	path = kumonosu
 	url = https://github.com/prulloac/kumonosu.git
 	branch = main
-[submodule "kumonosu-ai"]
-	path = kumonosu-ai
-	url = https://github.com/prulloac/kumonosu-ai.git
-	branch = main
-[submodule "kumonosu-code"]
-	path = kumonosu-code
-	url = https://github.com/prulloac/kumonosu-code.git
-	branch = main
-[submodule "kumonosu-codec-lz4"]
-	path = kumonosu-codec-lz4
-	url = https://github.com/prulloac/kumonosu-codec-lz4.git
-	branch = main
 [submodule "kumonosu-docs"]
 	path = kumonosu-docs
 	url = https://github.com/prulloac/kumonosu-docs.git
 	branch = main
-[submodule "kumonosu-git"]
-	path = kumonosu-git
-	url = https://github.com/prulloac/kumonosu-git.git
-	branch = main
-[submodule "kumonosu-image"]
-	path = kumonosu-image
-	url = https://github.com/prulloac/kumonosu-image.git
-	branch = main
 [submodule "kumonosu-skills"]
 	path = kumonosu-skills
 	url = https://github.com/prulloac/kumonosu-skills.git
+	branch = main
+[submodule "kumonosu-extensions"]
+	path = kumonosu-extensions
+	url = https://github.com/prulloac/kumonosu-extensions.git
 	branch = main

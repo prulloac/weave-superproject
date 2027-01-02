@@ -49,14 +49,13 @@ from this repository.
 
 | Path | Role |
 | --- | --- |
-| `kumonosu/` | Core CLI, engine, storage, MCP |
-| `kumonosu-ai/` | AI enrichment, embeddings, reranking, vision |
-| `kumonosu-code/` | Code and project analysis extension |
-| `kumonosu-codec-lz4/` | LZ4 codec extension |
+| `kumonosu/` | Core CLI, engine, storage, MCP, built-in codecs (`none`, `zstd`, `lz4`) |
+| `kumonosu-extensions/` | Consolidated first-party Go extensions (`kumonosu-ai`, `kumonosu-code`, `kumonosu-git`, `kumonosu-image`) |
 | `kumonosu-docs/` | Specs, ADRs, roadmap, backlog |
-| `kumonosu-git/` | Git source-provider extension |
-| `kumonosu-image/` | Image enrichment extension |
 | `kumonosu-skills/` | Agent skills and installers |
+
+Legacy individual plugin repositories (`kumonosu-ai`, `kumonosu-code`, `kumonosu-codec-lz4`,
+`kumonosu-git`, `kumonosu-image`) are archived on GitHub and removed from `.gitmodules`.
 
 Extensions remain standalone binaries that depend on the published Kumonosu contracts, never on this
 repository layout or on core Go internals.

@@ -8,14 +8,13 @@ releases.
 
 | Path | Repository | Role |
 | --- | --- | --- |
-| `kumonosu/` | [prulloac/kumonosu](https://github.com/prulloac/kumonosu) | Core CLI, engine, storage, MCP |
-| `kumonosu-ai/` | [prulloac/kumonosu-ai](https://github.com/prulloac/kumonosu-ai) | AI enrichment, embeddings, reranking, vision |
-| `kumonosu-code/` | [prulloac/kumonosu-code](https://github.com/prulloac/kumonosu-code) | Code and project analysis extension |
-| `kumonosu-codec-lz4/` | [prulloac/kumonosu-codec-lz4](https://github.com/prulloac/kumonosu-codec-lz4) | LZ4 codec extension |
+| `kumonosu/` | [prulloac/kumonosu](https://github.com/prulloac/kumonosu) | Core CLI, engine, storage, MCP, built-in codecs (`none`, `zstd`, `lz4`) |
+| `kumonosu-extensions/` | [prulloac/kumonosu-extensions](https://github.com/prulloac/kumonosu-extensions) | Consolidated first-party Go extensions (`kumonosu-ai`, `kumonosu-code`, `kumonosu-git`, `kumonosu-image`) |
 | `kumonosu-docs/` | [prulloac/kumonosu-docs](https://github.com/prulloac/kumonosu-docs) | Specs, ADRs, roadmap, backlog |
-| `kumonosu-git/` | [prulloac/kumonosu-git](https://github.com/prulloac/kumonosu-git) | Git source-provider extension |
-| `kumonosu-image/` | [prulloac/kumonosu-image](https://github.com/prulloac/kumonosu-image) | Image enrichment extension |
 | `kumonosu-skills/` | [prulloac/kumonosu-skills](https://github.com/prulloac/kumonosu-skills) | Agent skills and installers |
+
+Legacy individual plugin repositories (`kumonosu-ai`, `kumonosu-code`, `kumonosu-codec-lz4`,
+`kumonosu-git`, `kumonosu-image`) are archived on GitHub and removed from `.gitmodules`.
 
 ## Clone
 
