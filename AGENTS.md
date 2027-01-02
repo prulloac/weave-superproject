@@ -53,6 +53,7 @@ from this repository.
 | `kumonosu-extensions/` | Consolidated first-party Go extensions (`kumonosu-ai`, `kumonosu-code`, `kumonosu-git`, `kumonosu-image`) |
 | `kumonosu-docs/` | Specs, ADRs, roadmap, backlog |
 | `kumonosu-skills/` | Agent skills and installers |
+| `kumonosu-ui/` | Desktop UI (Wails) |
 
 Legacy individual plugin repositories (`kumonosu-ai`, `kumonosu-code`, `kumonosu-codec-lz4`,
 `kumonosu-git`, `kumonosu-image`) are archived on GitHub and removed from `.gitmodules`.

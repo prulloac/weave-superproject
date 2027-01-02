@@ -14,3 +14,7 @@
 	path = kumonosu-extensions
 	url = https://github.com/prulloac/kumonosu-extensions.git
 	branch = main
+[submodule "kumonosu-ui"]
+	path = kumonosu-ui
+	url = https://github.com/prulloac/kumonosu-ui.git
+	branch = main

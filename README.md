@@ -12,6 +12,7 @@ releases.
 | `kumonosu-extensions/` | [prulloac/kumonosu-extensions](https://github.com/prulloac/kumonosu-extensions) | Consolidated first-party Go extensions (`kumonosu-ai`, `kumonosu-code`, `kumonosu-git`, `kumonosu-image`) |
 | `kumonosu-docs/` | [prulloac/kumonosu-docs](https://github.com/prulloac/kumonosu-docs) | Specs, ADRs, roadmap, backlog |
 | `kumonosu-skills/` | [prulloac/kumonosu-skills](https://github.com/prulloac/kumonosu-skills) | Agent skills and installers |
+| `kumonosu-ui/` | [prulloac/kumonosu-ui](https://github.com/prulloac/kumonosu-ui) | Desktop UI (Wails) |
 
 Legacy individual plugin repositories (`kumonosu-ai`, `kumonosu-code`, `kumonosu-codec-lz4`,
 `kumonosu-git`, `kumonosu-image`) are archived on GitHub and removed from `.gitmodules`.
