@@ -10,10 +10,6 @@
 	path = kumonosu-skills
 	url = https://github.com/prulloac/kumonosu-skills.git
 	branch = main
-[submodule "kumonosu-extensions"]
-	path = kumonosu-extensions
-	url = https://github.com/prulloac/kumonosu-extensions.git
-	branch = main
 [submodule "kumonosu-ui"]
 	path = kumonosu-ui
 	url = https://github.com/prulloac/kumonosu-ui.git
